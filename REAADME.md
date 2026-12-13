@@ -1,1 +1,0 @@
-This is to learn how to play with claude to create production ready application in VueJS and nodeJs.
